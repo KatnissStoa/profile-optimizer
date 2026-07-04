@@ -7,8 +7,6 @@ description: >-
   browser automation, write LinkedIn DMs, or generate post hooks.
   Trigger words: LinkedIn profile, optimize profile, audit LinkedIn,
   rewrite headline, rewrite about, LinkedIn DM, post hook, profile update.
-metadata:
-  execution_mode: inherit
 ---
 
 # LinkedIn Profile Optimizer
